@@ -1,0 +1,15 @@
+[theme]
+# Forzamos el tema claro
+base="light"
+
+# Color del fondo principal (Blanco)
+backgroundColor="#FFFFFF"
+
+# Color del fondo de la barra lateral (Blanco puro)
+secondaryBackgroundColor="#FFFFFF"
+
+# Color de toooodos los textos (Negro)
+textColor="#000000"
+
+# Color de los botones y detalles (Puedes cambiar este rojo por el de OMER)
+primaryColor="#E63946"

@@ -1,0 +1,25 @@
+# 1. Archivo de contraseñas (¡NUNCA SUBIR!)
+*.env
+Untitled.ipynb
+VALIDACION_ESQUEMAS_TECNICOS.ipynb
+DOMINGO_TOSHIBA_PAGADO.ipynb
+
+# 2. Carpetas específicas a ignorar
+.ipynb_checkpoints/
+CURSO_PYTHON_AD/
+PROYECTO_ALMACEN/
+
+# 3. Archivos de datos e información de la empresa
+*.xlsx
+*.xlsm
+*.csv
+*.accdb
+*.bak
+*.docx
+*.pptx
+
+# 4. Archivos temporales y entornos de Python
+__pycache__/
+env/
+venv/
+.conda/

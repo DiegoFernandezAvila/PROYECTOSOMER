@@ -1,0 +1,6 @@
+streamlit
+pandas
+pyodbc
+thefuzz
+openpyxl
+python-dotenv
