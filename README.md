@@ -17,7 +17,7 @@ Este proyecto contiene diversas herramientas de automatización para áreas como
 | Carpeta / Archivo | Descripción |
 |---|---|
 | `AUTOMATIZACIÓN_FACTURAS_OMER/` | Scripts de cálculo y generación de facturas |
-| `PROYECTO_SOLICITUD_VIATICOS/` | Sistema de solicitud y control de viáticos | omerviaticos.com
+| `PROYECTO_SOLICITUD_VIATICOS/` | Sistema de solicitud y control de viáticos (omerviaticos.com)| 
 | `REPORTE_DIRECCION/` | Reportes de rentabilidad y gastos |
 | `SCRIPTS_APOYO_RH/` | Automatizaciones para Recursos Humanos |
 | `ACTUALIZAR_TECNICOSEQUEMASPAGO.ipynb` | Actualización de esquemas de pago |
